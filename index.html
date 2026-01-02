@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knot and Nosh</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts: Outfit for body, 'Anton' or similar chunky font for the mask? 
+         Let's stick to Outfit but use a very heavy weight, or maybe 'Fugaz One' / 'Titan One' for that sketch vibe?
+         The sketch has a hand-drawn / display feel. 'Rubik Mono One' or 'Slackey'? 
+         Let's stick to a super bold standard font for now to be safe, or 'Oswald'.
+         Actually, let's use 'Outfit' Black (900) for a clean look, or 'Lobster' if they want that flowy sketched look?
+         Sketch looked blocky. Let's use 'Outfit' 900.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="logo-container">
+            <img src="logokn.jpeg" alt="Knot and Nosh Logo" class="splash-logo">
+        </div>
+        <div class="loading-container">
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content hidden">
+        <div class="home-container">
+            <!-- Background Video -->
+            <video id="bg-video" autoplay muted loop playsinline>
+                <source src="knvideo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <!-- Text Mask Overlay -->
+            <div class="text-mask-overlay">
+                <!-- Burger Menu (Inside mask to get video effect) -->
+                <div class="burger-menu" id="burger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <!-- Horizontal Line below Burger Menu -->
+                <div class="header-line"></div>
+
+                <div class="mask-content">
+                    <div class="line line-1">Knot</div>
+                    <div class="line line-2">&</div>
+                    <div class="line line-3">Nosh</div>
+                    <button id="toggle-btn" class="calligraphy-btn">Click Me</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Navigation Overlay -->
+    <div id="nav-overlay" class="nav-overlay">
+        <button id="close-nav" class="close-btn">&times;</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
